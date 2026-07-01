@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Batch Request Demo</title>
+    <style>
+      body {
+        font-family:
+          system-ui,
+          -apple-system,
+          sans-serif;
+        padding: 2rem;
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #fafafa;
+        color: #333;
+      }
+      .actions {
+        display: flex;
+        gap: 0.5rem;
+        margin-bottom: 1.5rem;
+      }
+      button {
+        padding: 0.5rem 1rem;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        background-color: #fff;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: #f0f0f0;
+      }
+      #btn-batch {
+        background-color: #007bff;
+        color: white;
+        border-color: #0069d9;
+      }
+      #btn-batch:hover {
+        background-color: #0062cc;
+      }
+      pre {
+        background-color: #f4f4f4;
+        padding: 1rem;
+        border-radius: 4px;
+        overflow-x: auto;
+        border: 1px solid #eee;
+        min-height: 100px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Batch Request Example</h2>
+
+    <div class="actions">
+      <button id="btn-users">Fetch Users</button>
+      <button id="btn-posts">Fetch Posts</button>
+      <button id="btn-batch">Fetch All (Batch)</button>
+    </div>
+
+    <pre id="output">// Results will appear here...</pre>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
